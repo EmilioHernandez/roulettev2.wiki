@@ -40,3 +40,27 @@ http://http_path_to_url/api/client/create
     }
 }
 ```
+## Respuesta (Errors) en el caso de no pasarle ningún parametro en el cuerpo de la petición
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 202,
+            "description": "Parámetros erróneos",
+            "timestamp": 1515784218
+        },
+        "content": {
+            "name": [
+                "El Nombre del cliente es requerido"
+            ],
+            "url": [
+                "La Url es requerida"
+            ],
+            "country": [
+                "El id del pais es requerido"
+            ]
+        }
+    }
+}
+```
