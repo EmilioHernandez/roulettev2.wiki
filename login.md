@@ -1,4 +1,4 @@
-# Login. [Ir al home](./home)
+# Solicitar Token. [Ir al home](./home)
 
 | Nombre              | Descripción            | Tipo       |Acceso   | Respuesta     | Acciones    |
 |:--------------------|:-----------------------|:-----------|:--------|:--------------|:------------|
