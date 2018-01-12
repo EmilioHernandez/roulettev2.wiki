@@ -1,4 +1,4 @@
-# countries [Ir a Customer Services](./customer-services)
+# countries [Ir a home](./home)
 
 ## Url de la petición
 http://http_path_to_url/api/country/all
