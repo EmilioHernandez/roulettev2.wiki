@@ -10,7 +10,7 @@ http://http_path_to_url/api/client/profit
 	"dateAt": "2017-11-30"
 }
 ```
-## Especificación (En el caso de no pasarle ninguno de los parámetros enviara la consulta en el día actual
+## Especificación (En el caso de no pasarle ninguno de los parámetros enviara la consulta del día actual
 |Atributo     | Tipo de dato   | Descripción                | Requerido   |
 |:------------|:---------------|:---------------------------|:-----------:|
 |dateFrom| string | Corresponde al la fecha de inicio de la consulta  | no (opcional) |
@@ -24,19 +24,18 @@ http://http_path_to_url/api/client/profit
             "author": ".dev SPACE",
             "status": 200,
             "description": "OK",
-            "timestamp": 1515785469
+            "timestamp": 1515785721
         },
         "content": {
             "profit": {
-                "tickets": "0",
-                "grossSales": "0",
+                "tickets": "129,991",
+                "grossSales": "342,237,759",
                 "null": "0",
-                "cancelled": "0",
-                "netSale": "0",
-                "paid": "0",
-                "profit": "0"
+                "cancelled": "300",
+                "netSale": "342,237,459",
+                "paid": "282,230,832",
+                "profit": "60,006,627"
             }
         }
     }
 }
-```
