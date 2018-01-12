@@ -40,7 +40,7 @@ http://http_path_to_url/api/client/create
     }
 }
 ```
-## Respuesta con errores en el caso de no enviarle ningún parámetro en el cuerpo de la petición
+## Posibles errores al no enviar faltar algún elemento en el cuerpo de la petición
 ```json
 {
     "Dotworkers": {
