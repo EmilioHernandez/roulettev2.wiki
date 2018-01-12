@@ -1,4 +1,4 @@
-# Servicio para la gestión de Clientes. [Ir al home](./home)
+# Gestión de Clientes. [Ir al home](./home)
 
 | Nombre              | Descripción            | Tipo       |Acceso   | Respuesta     | Acciones    |
 |:--------------------|:-----------------------|:-----------|:--------|:--------------|:------------|
