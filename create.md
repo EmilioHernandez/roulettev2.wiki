@@ -1,2 +1,42 @@
 # create [Ir al Customer Services](./customer-services)
 
+## Url de la petición
+http://http_path_to_url/api/client/create
+
+## Cuerpo de petición  (POST)
+```json
+{
+	"name": "Test Client",
+	"url" : "http://test.url.com",
+	"country": 349
+}
+```
+## Especificación
+|Atributo     | Tipo de dato   | Descripción                | Requerido   |
+|:------------|:---------------|:---------------------------|:-----------:|
+|name| string | Corresponde al nombre del cliente  | si |
+|url| string | Corresponde a la url  | si |
+|country| string | Corresponde al id del pais  | si |
+
+## Respuesta (OK)
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 200,
+            "description": "OK",
+            "timestamp": 1515783873
+        },
+        "content": {
+            "client": {
+                "id": 37,
+                "name": "Test Client",
+                "url": "http://test.url.com",
+                "token": "bea47a36-282d-41a9-bc15-759726d3e86f",
+                "country": "Venezuela (UTC-04:00)"
+            }
+        }
+    }
+}
+```
