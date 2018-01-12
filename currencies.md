@@ -1,0 +1,42 @@
+# currencies [Ir a home](./home)
+
+## Url de la petición
+http://http_path_to_url/api/currency/all
+
+## Respuesta (OK)
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 200,
+            "description": "OK",
+            "timestamp": 1515786497
+        },
+        "content": {
+            "currencies": [
+                {
+                    "id": 1,
+                    "name": "Venezuelan Bolívar Fuerte"
+                },
+                {
+                    "id": 2,
+                    "name": "United States Dollar"
+                },
+                {
+                    "id": 3,
+                    "name": "Pesos Colombianos"
+                },
+                {
+                    "id": 4,
+                    "name": "Guaranies"
+                },
+                {
+                    "id": 5,
+                    "name": "Soles"
+                }
+            ]
+        }
+    }
+}
+```
