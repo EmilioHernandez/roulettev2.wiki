@@ -1,4 +1,4 @@
-# currencies [Ir a home](./home)
+# Monedas [Ir a home](./home)
 
 ## Url de la petición
 http://http_path_to_url/api/currency/all
