@@ -5,4 +5,5 @@
 | Login          | Servicio para loguearse a través de oauth2 |Emilio Hernández|[Ver](./login)|
 | Cliente| Servicios para la gestión de Clientes|Emilio Hernández|[Ver](./customer-services)|
 | Configuración | Servicios para crear la configuración de cada Cliente|Emilio Hernandez|[Ver](./config)|
-| Paises | Servicios para mostrar los paises regitrados en el sistema|Emilio Hernandez|[Ver](./countries)|
+| Paises | Servicio para mostrar los países registrados en el sistema|Emilio Hernandez|[Ver](./countries)|
+| Monedas| Servicio para mostrar las monedas registradas en el sistema|Emilio Hernandez|[Ver](./currencies)|
