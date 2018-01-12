@@ -1,4 +1,4 @@
-# profit [ir a Customer Services](./customer-services)
+# Profit del cliente [ir a Customer Services](./customer-services)
 
 ## Url de la petición
 http://http_path_to_url/api/client/profit
