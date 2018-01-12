@@ -1,4 +1,4 @@
-# profit [Ir al landing pages](./landing-pages)
+# profit [Customer Services](./customer-services)
 
 ## Url de la petición
 http://http_path_to_url/api/client/profit
