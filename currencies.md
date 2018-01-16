@@ -1,7 +1,7 @@
 # Monedas [Ir a home](./home)
 
 ## Url de la petición
-http://http_path_to_url/api/currency/all
+http://v2.api.roulette.dotworkers.com/api/currency/all
 
 ## Encabezados (Headers)
 |key     | value   | 
