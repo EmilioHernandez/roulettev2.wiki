@@ -1,7 +1,7 @@
 # Países [Ir a home](./home)
 
 ## Url de la petición
-http://http_path_to_url/api/country/all
+http://v2.api.roulette.dotworkers.com/api/country/all
 
 ## Encabezados (Headers)
 |key     | value   | 
