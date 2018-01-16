@@ -3,7 +3,14 @@
 ## Url de la petición
 http://http_path_to_url/api/config/:idCliente/create
 
-## Parámetro por url idClient (Corresponde al id del cliente que se le va a crear la configuración
+## Parámetro por url 
+*idClient (Corresponde al id del cliente que se le va a crear la configuración
+
+## Encabezados (Headers)
+|key     | value   | 
+|:------------|:---------------|
+|Accept| application/json | 
+|Authorization| Bearer token-suministrado|
 
 ## Cuerpo de petición  (POST)
 ```json
