@@ -35,3 +35,25 @@ POST
     }
 }
 ```
+
+## Posibles errores al no enviar algún elemento en el cuerpo de la petición
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 202,
+            "description": "Parámetros erróneos",
+            "timestamp": 1516109429
+        },
+        "content": {
+            "username": [
+                "El Usuario es requerido"
+            ],
+            "password": [
+                "La contraseña es requerida"
+            ]
+        }
+    }
+}
+```
