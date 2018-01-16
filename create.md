@@ -10,8 +10,10 @@ http://http_path_to_url/api/client/create
 |Authorization| Bearer token-suministrado|
 |Content-Type| application/json|
 
+## Tipo de petición
+POST
 
-## Cuerpo de petición  (POST)
+## Cuerpo de petición
 ```json
 {
 	"name": "Test Client",
