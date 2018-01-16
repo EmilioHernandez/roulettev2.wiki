@@ -25,7 +25,7 @@ POST
 |Atributo     | Tipo de dato   | Descripción                | Requerido   |
 |:------------|:---------------|:---------------------------|:-----------:|
 |name| string | Corresponde al nombre del cliente  | si |
-|url| string | Corresponde a la url  | si |
+|url| string | Corresponde a la url del cliente  | si |
 |country| string | Corresponde al id del pais  | si |
 
 ## Respuesta (OK)
