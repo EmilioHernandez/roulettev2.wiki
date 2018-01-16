@@ -1,5 +1,13 @@
 # Oauth2 access (Solicitud del token) [Ir a Home](./home)
 
+Genera el token de acceso del usuario por 4 horas, dicho token-suministrado es el que se colocara en los encabezados de la solicitud para los servicios de tipo privado al lado de la palabra Bearer, en caso de no pasarle a dichos servicios privados el token, o que el token sea invalido o que el token haya expirado la aplicación retornara 
+
+```json
+{
+    "message": "Unauthenticated."
+}
+```
+
 ## Url de petición
 http://path_to_url/oauth2-access
 
