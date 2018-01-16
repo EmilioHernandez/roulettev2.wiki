@@ -1,7 +1,7 @@
 # Profit del cliente [Ir a Gestión de Clientes](./customer-services)
 
 ## Url de la petición
-http://http_path_to_url/api/client/profit
+http://v2.api.roulette.dotworkers.com/api/client/profit
 
 ## Encabezados (Headers)
 |key     | value   | 
