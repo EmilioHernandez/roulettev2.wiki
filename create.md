@@ -71,3 +71,22 @@ http://http_path_to_url/api/client/create
     }
 }
 ```
+
+## En el caso de enviar una url no válida
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 202,
+            "description": "Parámetros erróneos",
+            "timestamp": 1516109809
+        },
+        "content": {
+            "url": [
+                "La url suministrada es incorrecta"
+            ]
+        }
+    }
+}
+```
