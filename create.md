@@ -3,6 +3,12 @@
 ## Url de la petición
 http://http_path_to_url/api/client/create
 
+## Encabezados (Headers)
+|key     | value   | 
+|:------------|:---------------|
+|Accept| application/json | 
+|Authorization| Bearer token-suministrado|
+
 ## Cuerpo de petición  (POST)
 ```json
 {
