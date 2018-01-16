@@ -3,6 +3,12 @@
 ## Url de la petición
 http://http_path_to_url/api/currency/all
 
+## Encabezados (Headers)
+|key     | value   | 
+|:------------|:---------------|
+|Accept| application/json | 
+|Authorization| Bearer token-suministrado|
+
 ## Respuesta (OK)
 ```json
 {
