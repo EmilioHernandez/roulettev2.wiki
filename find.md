@@ -28,7 +28,7 @@ GET
         },
         "content": {
             "config": {
-                "client": "SellaTuParley",
+                "client": "client_test",
                 "amount_maxim_sales": "100000000",
                 "cant_to_pay": 32,
                 "max_amount": "1000000",
