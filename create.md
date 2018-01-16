@@ -1,7 +1,7 @@
 # Crear Cliente [Ir a Gestión de clientes](./customer-services)
 
 ## Url de la petición
-http://http_path_to_url/api/client/create
+http://v2.api.roulette.dotworkers.com/api/client/create
 
 ## Encabezados (Headers)
 |key     | value   | 
