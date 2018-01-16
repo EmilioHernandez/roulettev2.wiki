@@ -1,7 +1,13 @@
-# Profit del cliente [ir a Customer Services](./customer-services)
+# Profit del cliente [Ir a Customer Services](./customer-services)
 
 ## Url de la petición
 http://http_path_to_url/api/client/profit
+
+## Encabezados (Headers)
+|key     | value   | 
+|:------------|:---------------|
+|Accept| application/json | 
+|Authorization| Bearer token-suministrado|
 
 ## Cuerpo de petición  (POST)
 ```json
@@ -10,7 +16,7 @@ http://http_path_to_url/api/client/profit
 	"dateAt": "2017-11-30"
 }
 ```
-## Especificación (En el caso de no pasarle ninguno de los parámetros enviara la consulta del día actual
+## Especificación (En el caso de no pasar ninguno de los parámetros el servicio enviara el profit del día actual
 |Atributo     | Tipo de dato   | Descripción                | Requerido   |
 |:------------|:---------------|:---------------------------|:-----------:|
 |dateFrom| string | Corresponde al la fecha de inicio de la consulta  | no (opcional) |
