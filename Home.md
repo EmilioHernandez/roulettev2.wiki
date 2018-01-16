@@ -2,7 +2,7 @@
 
 | Nombre             | Descripción              | Autor         | Acciones     |
 | :----------------- | :----------------------- | :------------ | :----------- | 
-| Login          | Servicio para loguearse a través de oauth2 |Emilio Hernández|[Ver](./login)|
+| Login          | Servicio para loguearse a través de oauth2 |Emilio Hernández|[Ver](./oauth2-access)|
 | Cliente| Servicios para la gestión de Clientes|Emilio Hernández|[Ver](./customer-services)|
 | Configuración | Servicios para crear la configuración de cada Cliente|Emilio Hernandez|[Ver](./config)|
 | Paises | Servicio para mostrar los países registrados en el sistema|Emilio Hernandez|[Ver](./countries)|
