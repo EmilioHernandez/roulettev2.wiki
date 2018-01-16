@@ -10,7 +10,10 @@ http://http_path_to_url/api/client/profit
 |Authorization| Bearer token-suministrado|
 |Content-Type| application/json|
 
-## Cuerpo de petición  (POST)
+## Tipo de petición
+POST
+
+## Cuerpo de petición
 ```json
 {
 	"dateFrom": "2017-09-01",
