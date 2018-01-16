@@ -1,0 +1,58 @@
+# Crear Configuración [Ir a Home](./home)
+
+## Url de la petición
+http://http_path_to_url/api/config/:idCliente/create
+
+## Parámetro por url idClient (Corresponde al id del cliente que se le va a crear la configuración
+
+## Cuerpo de petición  (POST)
+```json
+{
+	"numberAnimals": 1,
+	"maxAmountSales": 100,
+	"multipleToPay": 50,
+	"queryUrl": "http://v2.api.roulettev2.dotworkers.co/api/config/36/create",
+	"currencyId": 1,
+	"maxAmount": 20,
+	"minAmount": 10
+}
+```
+## Especificación
+|Atributo     | Tipo de dato   | Descripción                | Requerido   |
+|:------------|:---------------|:---------------------------|:-----------:|
+|numberAnimals| int| Corresponde al número de animales permitidos (1-38)  | si |
+|maxAmountSales| float| Corresponde al Monto Máximo en Ventas (diario)  | si |
+|multipleToPay| int| Corresponde al número de veces a pagar por apuesta  | si |
+|queryUrl| string | Corresponde a la url | si |
+|currencyId| int| Corresponde al id de la moneda| si |
+|maxAmount| float| Monto Maximo por Apuesta| si |
+|minAmount| float| Corresponde al Monto Mínimo por Apuesta| si |
+
+## Respuesta (OK)
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 200,
+            "description": "OK",
+            "timestamp": 1516108846
+        },
+        "content": {
+            "config": {
+                "id": 16,
+                "cant_animal": 1,
+                "amount_maxim_sales": 100,
+                "cant_to_pay": 50,
+                "client_id": 36,
+                "url_consult": "http://v2.api.roulettev2.dotworkers.co/api/config/36/create",
+                "currency_id": 1,
+                "max_amount": 20,
+                "min_amount": 10
+            }
+        }
+    }
+}
+```
+
+
