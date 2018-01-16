@@ -11,6 +11,7 @@ http://http_path_to_url/api/config/:idCliente/create
 |:------------|:---------------|
 |Accept| application/json | 
 |Authorization| Bearer token-suministrado|
+|Content-Type| application/json|
 
 ## Cuerpo de petición  (POST)
 ```json
