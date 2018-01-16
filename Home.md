@@ -2,8 +2,8 @@
 
 | Nombre             | Descripción              | Autor         | Acciones     |
 | :----------------- | :----------------------- | :------------ | :----------- | 
-| Login          | Servicio para loguearse a través de oauth2 |Emilio Hernández|[Ver](./oauth2-access)|
-| Cliente| Servicios para la gestión de Clientes|Emilio Hernández|[Ver](./customer-services)|
-| Configuración | Servicios para crear la configuración de cada Cliente|Emilio Hernandez|[Ver](./configuration)|
-| Paises | Servicio para mostrar los países registrados en el sistema|Emilio Hernandez|[Ver](./countries)|
-| Monedas| Servicio para mostrar las monedas registradas en el sistema|Emilio Hernandez|[Ver](./currencies)|
+| 1. Login          | Servicio para loguearse a través de oauth2 |Emilio Hernández|[Ver](./oauth2-access)|
+| 2. Cliente| Servicios para la gestión de Clientes|Emilio Hernández|[Ver](./customer-services)|
+| 3. Configuración | Servicios para crear la configuración de cada Cliente|Emilio Hernandez|[Ver](./configuration)|
+| 4. Paises | Servicio para mostrar los países registrados en el sistema|Emilio Hernandez|[Ver](./countries)|
+| 5. Monedas| Servicio para mostrar las monedas registradas en el sistema|Emilio Hernandez|[Ver](./currencies)|
