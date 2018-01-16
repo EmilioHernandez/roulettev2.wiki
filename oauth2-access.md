@@ -3,6 +3,12 @@
 ## Url de petición
 http://path_to_url/oauth2-access
 
+## Encabezados (Headers)
+|key     | value   | 
+|:------------|:---------------|
+|Content-Type| application/json| 
+
+
 ## Tipo de petición
 POST
 
