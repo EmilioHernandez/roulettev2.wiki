@@ -8,6 +8,7 @@ http://http_path_to_url/api/currency/all
 |:------------|:---------------|
 |Accept| application/json | 
 |Authorization| Bearer token-suministrado|
+|Content-Type| application/json|
 
 ## Respuesta (OK)
 ```json
