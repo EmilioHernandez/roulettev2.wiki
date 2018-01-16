@@ -1,10 +1,10 @@
 # Crear Configuración [Ir a Configuracion del cliente](./config-services)
 
 ## Url de la petición
-http://v2.api.roulette.dotworkers.com/api/config/:idCliente/create
+http://v2.api.roulette.dotworkers.com/api/config/:clientId/create
 
 ## Parámetro por url 
-*idClient (Corresponde al id del cliente que se le va a crear la configuración
+*clientId(Corresponde al id del cliente que se le va a crear la configuración
 
 ## Encabezados (Headers)
 |key     | value   | 
