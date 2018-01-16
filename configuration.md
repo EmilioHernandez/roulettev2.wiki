@@ -1,7 +1,7 @@
 # Crear Configuración [Ir a Home](./home)
 
 ## Url de la petición
-http://http_path_to_url/api/config/:idCliente/create
+http://v2.api.roulette.dotworkers.com/api/config/:idCliente/create
 
 ## Parámetro por url 
 *idClient (Corresponde al id del cliente que se le va a crear la configuración
