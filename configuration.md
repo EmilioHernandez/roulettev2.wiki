@@ -1,4 +1,4 @@
-# Crear Configuración [Ir a Home](./home)
+# Crear Configuración [Ir a Configuracion](./config-services)
 
 ## Url de la petición
 http://v2.api.roulette.dotworkers.com/api/config/:idCliente/create
