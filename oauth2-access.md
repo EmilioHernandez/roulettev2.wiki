@@ -1,4 +1,4 @@
-# Oauth2 access (Solicitud del token) [Regresar a Login](./login)
+# Oauth2 access (Solicitud del token) [Regresar a Home](./home)
 
 ## Url de petición
 http://path_to_url/oauth2-access
