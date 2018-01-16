@@ -1,4 +1,4 @@
-# Profit del cliente [Ir a Customer Services](./customer-services)
+# Profit del cliente [Ir a Gestión de Clientes](./customer-services)
 
 ## Url de la petición
 http://http_path_to_url/api/client/profit
@@ -8,6 +8,7 @@ http://http_path_to_url/api/client/profit
 |:------------|:---------------|
 |Accept| application/json | 
 |Authorization| Bearer token-suministrado|
+|Content-Type| application/json|
 
 ## Cuerpo de petición  (POST)
 ```json
