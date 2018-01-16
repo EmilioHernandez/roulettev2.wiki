@@ -34,7 +34,7 @@ POST
 |numberAnimals| int| Corresponde al número de animales permitidos (1-38)  | si |
 |maxAmountSales| float| Corresponde al Monto Máximo en Ventas (diario)  | si |
 |multipleToPay| int| Corresponde al número de veces a pagar por apuesta  | si |
-|queryUrl| string | Corresponde a la url | si |
+|queryUrl| string | Corresponde a la url donde se enviaran las peticiones para la consulta de balance, transacciones de Débito y C´redito de los usuarios  | si |
 |currencyId| int| Corresponde al id de la moneda| si |
 |maxAmount| float| Monto Maximo por Apuesta| si |
 |minAmount| float| Corresponde al Monto Mínimo por Apuesta| si |
