@@ -1,7 +1,7 @@
 # Listado de clientes [Ir a Gestión de Clientes](./customer-services)
 
 ## Url de la petición
-http://http_path_to_url/api/client/all
+http://v2.api.roulette.dotworkers.com/api/client/all
 
 ## Encabezados (Headers)
 |key     | value   | 
