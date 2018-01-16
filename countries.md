@@ -10,6 +10,9 @@ http://http_path_to_url/api/country/all
 |Authorization| Bearer token-suministrado|
 |Content-Type| application/json|
 
+## Tipo de petición
+GET
+
 ## Respuesta (OK)
 ```json
 {
