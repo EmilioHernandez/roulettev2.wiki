@@ -9,7 +9,7 @@ Genera el token de acceso del usuario por 4 horas, dicho token-suministrado es e
 ```
 
 ## Url de petición
-http://path_to_url/oauth2-access
+http://v2.api.roulette.dotworkers.com/oauth2-access
 
 ## Encabezados (Headers)
 |key     | value   | 
