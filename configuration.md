@@ -54,5 +54,39 @@ http://http_path_to_url/api/config/:idCliente/create
     }
 }
 ```
-
-
+## Posibles errores al no enviar algún elemento en el cuerpo de la petición
+```json
+{
+    "Dotworkers": {
+        "header": {
+            "author": ".dev SPACE",
+            "status": 202,
+            "description": "Parámetros erróneos",
+            "timestamp": 1516108964
+        },
+        "content": {
+            "numberAnimals": [
+                "La Cantidad de Animales es requerida"
+            ],
+            "maxAmountSales": [
+                "El Monto Máximo en Ventas es requerido"
+            ],
+            "multipleToPay": [
+                "La Cantidad de veces a pagar por apuesta es requerida"
+            ],
+            "queryUrl": [
+                "El enpoint de consulta es requerido"
+            ],
+            "currencyId": [
+                "El id de la Moneda es requerida"
+            ],
+            "maxAmount": [
+                "El Monto Máximo por apuesta es requerido"
+            ],
+            "minAmount": [
+                "El Monto Mínimo por apuesta es requerido"
+            ]
+        }
+    }
+}
+```
