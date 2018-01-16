@@ -6,8 +6,9 @@ http://http_path_to_url/api/client/create
 ## Encabezados (Headers)
 |key     | value   | 
 |:------------|:---------------|
-|Content-Type| application/json | 
+|Accept| application/json | 
 |Authorization| Bearer token-suministrado|
+|Content-Type| application/json|
 
 
 ## Cuerpo de petición  (POST)
