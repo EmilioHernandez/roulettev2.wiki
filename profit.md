@@ -24,7 +24,7 @@ POST
 ## Especificación (En el caso de no pasar ninguno de los parámetros el servicio enviara el profit del día actual
 |Atributo     | Tipo de dato   | Descripción                | Requerido   |
 |:------------|:---------------|:---------------------------|:-----------:|
-|clientId| int| Corresponde al id del cliente  | no (opcional) |
+|clientId| int| Corresponde al id del cliente  | si |
 |dateFrom| string | Corresponde al la fecha de inicio de la consulta  | no (opcional) |
 |dateAt| string | Corresponde al la fecha final de la consulta  | no (opcional)  |
 
