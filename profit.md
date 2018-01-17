@@ -20,7 +20,7 @@ POST
 |dateFrom| string | Corresponde al la fecha de inicio de la consulta  | no (opcional) |
 |dateAt| string | Corresponde al la fecha final de la consulta  | no (opcional)  |
 
-## Cuerpo de petición, en el caso de querer el profit individual de ese cliente
+## Cuerpo de la petición, en el caso de querer el profit individual de ese cliente
 ```json
 {
   "clientId": 4,
@@ -59,7 +59,7 @@ POST
 }
 ```
 
-## Cuerpo de petición, en el caso de querer el profit general de todos los clientes
+## Cuerpo de la petición, en el caso de querer el profit general de todos los clientes
 ```json
 {
   "dateFrom": "2017-09-01",
