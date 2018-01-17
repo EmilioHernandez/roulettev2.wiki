@@ -43,7 +43,7 @@ POST
         "content": {
             "client": {
                 "id": 4,
-                "name": "STP",
+                "name": "This Client",
                 "details": {
                     "tickets": "129,991",
                     "grossSales": "342,237,759",
