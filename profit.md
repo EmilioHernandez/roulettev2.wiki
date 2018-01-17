@@ -13,7 +13,7 @@ http://v2.api.roulette.dotworkers.com/api/client/profit
 ## Tipo de petición
 POST
 
-## Especificación (En el caso de no pasar las fechas se enviara el profit del día actual
+## Especificación (En el caso de no pasar las fechas se enviara el profit del día actual)
 |Atributo     | Tipo de dato   | Descripción                | Requerido   |
 |:------------|:---------------|:---------------------------|:-----------:|
 |clientId| int| Corresponde al id del cliente  | no (opcional) |
@@ -30,7 +30,7 @@ POST
 ```
 
 
-## Respuesta Para un cliente en particular(OK)
+## Respuesta para un cliente en particular(OK)
 ```json
 {
     "Dotworkers": {
